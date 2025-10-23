@@ -1,0 +1,10 @@
+transformers
+speechrecognition
+gtts
+torch
+pyaudio 
+playsound 
+openai 
+pygame 
+flask
+pocketsphinx 
